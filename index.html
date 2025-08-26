@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prodigy Infotech – Task-02 | Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fixed Header / Nav -->
+  <header class="navbar" id="navbar">
+    <div class="brand">ProDigy Infotech</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#stopwatch">Stopwatch</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="badge">Task-02</div>
+      <h1>Stopwatch <span class="thin">Web Application</span></h1>
+      <p class="subtitle">HTML • CSS • JavaScript — start, pause, reset & record laps</p>
+
+      <!-- Decorative gradient shapes -->
+      <div class="shapes">
+        <div class="grad-square"></div>
+        <div class="grad-circle"></div>
+        <div class="half-circle"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stopwatch Card -->
+  <main id="stopwatch" class="container">
+    <div class="card">
+      <h2>Stopwatch</h2>
+      <div class="timer" id="display">00:00.00</div>
+
+      <div class="controls">
+        <button id="startBtn" class="btn primary">Start</button>
+        <button id="pauseBtn" class="btn">Pause</button>
+        <button id="lapBtn" class="btn">Lap</button>
+        <button id="resetBtn" class="btn danger">Reset</button>
+      </div>
+
+      <div class="hint">
+        ⌨️ Shortcuts: <kbd>S</kbd> Start/Resume, <kbd>P</kbd> Pause, <kbd>L</kbd> Lap, <kbd>R</kbd> Reset
+      </div>
+
+      <div class="laps">
+        <div class="laps-header">
+          <span>#</span><span>Lap Time</span><span>Total Time</span>
+        </div>
+        <ul id="lapsList"></ul>
+      </div>
+    </div>
+  </main>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h3>Comillas Negras</h3>
+    <p>
+      This stopwatch demonstrates precise time tracking using <strong>requestAnimationFrame</strong> for smooth updates,
+      with clean separation of concerns across HTML, CSS and JavaScript.
+    </p>
+  </section>
+
+  <footer class="footer">
+    <span>© ProDigy Infotech • Task-02</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
